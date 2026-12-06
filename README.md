@@ -1,4 +1,4 @@
-# Hi there, I'm miaomiaomiao (@qiahasu) 👋🐾
+# Hi there, I'm miaomiaomiao (@qiao-hehe) 👋🐾
 
 > Exploring browser extensions, creative tools, and AI-assisted workflows.  
 > 正在折腾浏览器扩展、效率小工具与 AI 辅助开发工作流 ✨
@@ -9,8 +9,8 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**pixiv-quick-downloader**](https://github.com/qiahasu/pixiv-quick-downloader) | Pixiv 插画/多图漫画 ZIP 与小说文本（TXT / Markdown）快捷下载助手 | `JavaScript` `Chrome MV3` |
-| [**pinterest-hd-downloader**](https://github.com/qiahasu/pinterest-hd-downloader) | Pinterest 及常用灵感站原图 / 动图 / 视频抓取助手（支持悬浮秒下、本地去重、WebP 转存与 ZIP 打包） | `JavaScript` `Chrome MV3` |
+| [**pixiv-quick-downloader**](https://github.com/qiao-hehe/pixiv-quick-downloader) | Pixiv 插画/多图漫画 ZIP 与小说文本（TXT / Markdown）快捷下载助手 | `JavaScript` `Chrome MV3` |
+| [**pinterest-hd-downloader**](https://github.com/qiao-hehe/pinterest-hd-downloader) | Pinterest 及常用灵感站原图 / 动图 / 视频抓取助手（支持悬浮秒下、本地去重、WebP 转存与 ZIP 打包） | `JavaScript` `Chrome MV3` |
 
 ---
 
@@ -21,4 +21,4 @@
 
 ---
 
-<sub>🐾 Maintained with ❤️ & AI assistant (`qiahasu` Workspace)</sub>
+<sub>🐾 Maintained with ❤️ & AI assistant (`qiao-hehe` Workspace)</sub>

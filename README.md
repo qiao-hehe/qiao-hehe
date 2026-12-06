@@ -9,6 +9,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**qiao-hehe.github.io**](https://qiao-hehe.github.io) | 绝区零「绳网」交互攻略终端（代理人图鉴、危局/战线、摸金地图、菲林计算器） | `HTML/CSS/JS` `GitHub Pages` |
 | [**pixiv-quick-downloader**](https://github.com/qiao-hehe/pixiv-quick-downloader) | Pixiv 插画/多图漫画 ZIP 与小说文本（TXT / Markdown）快捷下载助手 | `JavaScript` `Chrome MV3` |
 | [**pinterest-hd-downloader**](https://github.com/qiao-hehe/pinterest-hd-downloader) | Pinterest 及常用灵感站原图 / 动图 / 视频抓取助手（支持悬浮秒下、本地去重、WebP 转存与 ZIP 打包） | `JavaScript` `Chrome MV3` |
 

@@ -9,6 +9,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**pixiv-quick-downloader**](https://github.com/qiahasu/pixiv-quick-downloader) | Pixiv 插画/多图漫画 ZIP 与小说文本（TXT / Markdown）快捷下载助手 | `JavaScript` `Chrome MV3` |
 | [**pinterest-hd-downloader**](https://github.com/qiahasu/pinterest-hd-downloader) | Pinterest 及常用灵感站原图 / 动图 / 视频抓取助手（支持悬浮秒下、本地去重、WebP 转存与 ZIP 打包） | `JavaScript` `Chrome MV3` |
 
 ---
